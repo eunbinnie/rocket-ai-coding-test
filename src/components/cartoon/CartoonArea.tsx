@@ -1,5 +1,5 @@
 import CartoonTitle from './CartoonTitle';
-import Overlay from './Overlay';
+import Overlay from '../Overlay';
 import SpeechBubble from './SpeechBubble';
 
 // 말풍선에 들어갈 텍스트 정리

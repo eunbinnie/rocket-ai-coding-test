@@ -1,4 +1,4 @@
-import CartoonArea from '@/components/CartoonArea';
+import CartoonArea from '@/components/cartoon/CartoonArea';
 
 export default function Home() {
   return (
