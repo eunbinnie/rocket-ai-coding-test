@@ -11,7 +11,7 @@ const CartoonArea = () => {
           <span className="xs:text-xl text-[clamp(1px,4.25vw,20px)] text-white">
             제 1장
           </span>
-          <div className="relative flex h-5 w-full max-w-[157px] justify-center">
+          <div className="relative flex h-5 w-[41.9%] max-w-[157px] justify-center">
             <Divider />
           </div>
           <h1 className="xs:text-xl text-[clamp(1px,4.25vw,20px)] text-white">
