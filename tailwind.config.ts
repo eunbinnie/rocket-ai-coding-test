@@ -17,8 +17,29 @@ const config: Config = {
       colors: {
         black: '#000000',
         white: '#ffffff',
+        gray: {
+          100: '#F5F3EC',
+          200: '#F9F9F9',
+          500: '#8A8A8A',
+          600: '#424242',
+          800: '#2F2F2F',
+        },
+        red: {
+          500: '#C23030',
+        },
+        teal: {
+          500: '#18868C',
+        },
+        blue: {
+          500: '#1B2F49',
+          600: '#2B557E',
+        },
+        gold: {
+          500: '#BFAF6A',
+        },
         brown: {
-          100: '#f3f2ef',
+          100: '#F3F2EF',
+          200: '#F5F3EC',
         },
       },
       backgroundImage: {

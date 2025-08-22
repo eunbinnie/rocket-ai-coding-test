@@ -19,3 +19,27 @@
 img {
   width: 100%;
 }
+
+.saju-result-wrapper::before {
+  content: '';
+  position: absolute;
+  width: 100%;
+  top: 4%;
+  bottom: 4%;
+  border-top: 1px solid #2b557e;
+  border-bottom: 1px solid #2b557e;
+  pointer-events: none;
+}
+
+.saju-result-wrapper::after {
+  content: '';
+  position: absolute;
+  height: 100%;
+  top: 0;
+  bottom: 0;
+  left: 2%;
+  right: 2%;
+  border-left: 1px solid #2b557e;
+  border-right: 1px solid #2b557e;
+  pointer-events: none;
+}
