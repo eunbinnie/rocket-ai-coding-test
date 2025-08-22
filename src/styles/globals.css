@@ -1,3 +1,17 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@font-face {
+  font-family: 'GyeonggiBatang';
+  src: url('/fonts/Batang_Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: 'normal';
+}
+
+@font-face {
+  font-family: 'GyeonggiBatang';
+  src: url('/fonts/Batang_Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: 'normal';
+}
