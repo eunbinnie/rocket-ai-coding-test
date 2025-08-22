@@ -1,4 +1,5 @@
 import Divider from '@/assets/icons/divider.svg';
+import Image from 'next/image';
 
 const CartoonArea = () => {
   return (
@@ -19,6 +20,23 @@ const CartoonArea = () => {
         </div>
         <div className="absolute top-0 aspect-[375/261] w-full bg-overlay-dark-top" />
         <div className="absolute bottom-0 aspect-[375/195] w-full bg-overlay-light-down" />
+      </div>
+      {/* 첫번째 말풍선 */}
+      <div className="relative mt-[-66px] aspect-[257/181] w-[68.53%]">
+        <Image
+          src={'/images/speech-bubble-top.svg'}
+          alt="말풍선"
+          fill
+          priority
+          sizes="max-width:100%"
+        />
+        <p className="absolute bottom-[23.76%] left-1/2 -translate-x-1/2 whitespace-nowrap text-[clamp(1px,4.25vw,18px)] leading-[1.5]">
+          이제 본격적으로
+          <br />
+          은빈님의 사주팔자를
+          <br />
+          분석해볼 차례네요.
+        </p>
       </div>
     </section>
   );
