@@ -1,8 +1,8 @@
-import CartoonArea from "@/components/CartoonArea";
+import CartoonArea from '@/components/CartoonArea';
 
 export default function Home() {
   return (
-    <div>
+    <div className="pb-20">
       <CartoonArea />
     </div>
   );
