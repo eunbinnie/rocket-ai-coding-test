@@ -8,7 +8,7 @@ export default function App({ Component, pageProps }: AppProps) {
       <Head>
         <title>로켓에이아이 코딩 테스트</title>
       </Head>
-      <div className="max-w-md bg-red-600 mx-auto">
+      <div className="max-w-md bg-brown-100 min-h-dvh mx-auto">
         <Component {...pageProps} />
       </div>
     </>
