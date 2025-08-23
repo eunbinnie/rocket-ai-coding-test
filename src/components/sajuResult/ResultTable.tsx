@@ -9,6 +9,10 @@ import {
   TWELVE_SHINSAL,
   TWELVE_UNSEONG,
 } from '@/constants/sajuTableData';
+import RowHeader from '../table/RowHeader';
+import ElementCell from '../table/ElementCell';
+import TextCell from '../table/TextCell';
+import MultiTextCell from '../table/MultiTextCell';
 
 const ResultTable = () => {
   return (
@@ -27,150 +31,59 @@ const ResultTable = () => {
           ))}
         </tr>
       </thead>
+
       <tbody>
         <tr className="border-b border-black">
-          <th scope="row" className="border-r border-black py-2">
-            <div className="text-xs leading-[1.4]">十星</div>
-            <div className="text-[8px] font-bold leading-none">(십성)</div>
-          </th>
+          <RowHeader ch="十星" ko="십성" />
           {SIP_SEONG.map((item) => (
-            <td
-              key={item.id}
-              className="border-r-[0.5px] border-gray-500 last:border-none"
-            >
-              <div className="flex flex-col justify-center">
-                <span className="text-[15px] leading-[1.4]">{item.ch}</span>
-                <span className="text-[10px] font-bold">({item.ko})</span>
-              </div>
-            </td>
+            <TextCell key={item.id} item={item} />
           ))}
         </tr>
 
         <tr className="border-b-[0.5px] border-gray-400">
-          <th scope="row" className="border-r border-black">
-            <div className="text-xs leading-[1.4]">天干</div>
-            <div className="text-[8px] font-bold leading-none">(천간)</div>
-          </th>
+          <RowHeader ch="天干" ko="천간" />
           {CHEON_GAN.map((item) => (
-            <td
-              key={item.id}
-              className="border-r-[0.5px] border-gray-500 last:border-none"
-            >
-              <div className="mx-[5px] my-[6px] flex aspect-square flex-col justify-center rounded-xl bg-gray-800 p-2">
-                <div className="text-[8px] leading-[1.2] text-white">
-                  {item.ko}
-                </div>
-                <div className="text-2xl leading-none text-white">
-                  {item.ch}
-                </div>
-                <div className="text-[8px] leading-[1.2] text-white">
-                  {item.elment}
-                </div>
-              </div>
-            </td>
+            <ElementCell key={item.id} item={item} />
           ))}
         </tr>
-        {/* 지지 */}
+
         <tr className="border-b border-black">
-          <th scope="row" className="border-r border-black">
-            <div className="text-xs leading-[1.4]">地支</div>
-            <div className="text-[8px] font-bold leading-none">(지지)</div>
-          </th>
+          <RowHeader ch="地支" ko="지지" />
           {JI_JI.map((item) => (
-            <td
-              key={item.id}
-              className="border-r-[0.5px] border-gray-500 last:border-none"
-            >
-              <div className="mx-[5px] my-[6px] flex aspect-square flex-col justify-center rounded-xl bg-teal-500 p-2">
-                <div className="text-[8px] leading-[1.2] text-white">
-                  {item.ko}
-                </div>
-                <div className="text-2xl leading-none text-white">
-                  {item.ch}
-                </div>
-                <div className="text-[8px] leading-[1.2] text-white">
-                  {item.elment}
-                </div>
-              </div>
-            </td>
+            <ElementCell key={item.id} item={item} />
           ))}
         </tr>
-        {/* 십성 */}
+
         <tr className="border-b border-black">
-          <th scope="row" className="border-r border-black py-2">
-            <div className="text-xs leading-[1.4]">十星</div>
-            <div className="text-[8px] font-bold leading-none">(십성)</div>
-          </th>
+          <RowHeader ch="十星" ko="십성" />
           {SIP_SEONG_RELATION.map((item) => (
-            <td
-              key={item.id}
-              className="border-r-[0.5px] border-gray-500 last:border-none"
-            >
-              <div className="flex flex-col justify-center">
-                <span className="text-[15px] leading-[1.4]">{item.ch}</span>
-                <span className="text-[10px] font-bold">({item.ko})</span>
-              </div>
-            </td>
+            <TextCell key={item.id} item={item} />
           ))}
         </tr>
-        {/* 십이운성 */}
+
         <tr className="border-b border-black">
-          <th scope="row" className="border-r border-black py-2">
-            <div className="text-[10px] leading-[1.4]">十二運星</div>
-            <div className="text-[8px] font-bold leading-none">(십이운성)</div>
-          </th>
+          <RowHeader ch="十二運星" ko="십이운성" />
           {TWELVE_UNSEONG.map((item) => (
-            <td
-              key={item.id}
-              className="border-r-[0.5px] border-gray-500 last:border-none"
-            >
-              <div className="flex flex-col justify-center">
-                <span className="text-[15px] leading-[1.4]">{item.ch}</span>
-                <span className="text-[10px] font-bold">({item.ko})</span>
-              </div>
-            </td>
+            <TextCell key={item.id} item={item} />
           ))}
         </tr>
-        {/* 십이신살 */}
+
         <tr className="border-b border-black">
-          <th scope="row" className="border-r border-black py-2">
-            <div className="text-[10px] leading-[1.4]">十二神殺</div>
-            <div className="text-[8px] font-bold leading-none">(십이신살)</div>
-          </th>
+          <RowHeader ch="十二神殺" ko="십이신살" />
           {TWELVE_SHINSAL.map((item) => (
-            <td
-              key={item.id}
-              className="border-r-[0.5px] border-gray-500 last:border-none"
-            >
-              <div className="flex flex-col justify-center">
-                <span className="text-[15px] leading-[1.4]">{item.ch}</span>
-                <span className="text-[10px] font-bold">({item.ko})</span>
-              </div>
-            </td>
+            <TextCell key={item.id} item={item} />
           ))}
         </tr>
-        {/* 귀인 */}
+
         <tr className="border-b border-black">
-          <th scope="row" className="border-r border-black py-2">
-            <div className="text-xs leading-[1.4]">貴人</div>
-            <div className="text-[8px] font-bold leading-none">(귀인)</div>
-          </th>
+          <RowHeader ch="貴人" ko="귀인" />
           {GWI_IN.map((item, index) => (
             <td
               key={index}
               className="border-r-[0.5px] border-gray-500 last:border-none"
             >
               {item.length > 0 ? (
-                <div className="flex flex-col justify-center gap-[6px]">
-                  {item.map((item) => (
-                    <div key={item.id} className="flex flex-col justify-center">
-                      <span className="text-[15px] leading-[1.4]">
-                        {item.ch}
-                      </span>
-                      <span className="text-[10px] font-bold">({item.ko})</span>
-                    </div>
-                  ))}
-                </div>
+                <MultiTextCell item={item} />
               ) : (
                 <span className="text-[10px] font-bold">(없음)</span>
               )}
