@@ -28,21 +28,21 @@ const CartoonArea = () => {
 
       <SpeechBubble
         imgSrc="/images/speech-bubble-top.svg"
-        bubbleClassName="relative mt-[-15%] aspect-[257/181] w-[68.53%]"
+        bubbleClassName="relative mt-[calc(clamp(10px,16vw,60px)*-1)] aspect-[257/181] w-[clamp(30px,68.27vw,256px)]"
         text={FIRST_BUBBLE_TEXT}
-        textClassName="bottom-[23.76%]"
+        textClassName="bottom-[clamp(5px,10.67vw,40px)]"
       />
 
-      <div className="mr-6 mt-5">
+      <div className="mr-[clamp(4px,6.4vw,24px)] mt-[clamp(3px,5.3vw,20px)]">
         <img src="/images/cartoon2.png" alt="슥슥 붓으로 글쓰는 이미지" />
       </div>
 
-      <div className="relative mt-10">
+      <div className="relative mt-[clamp(5px,10.67vw,40px)]">
         <SpeechBubble
           imgSrc="/images/speech-bubble-bottom.svg"
-          bubbleClassName="absolute left-0 top-[-38%] aspect-[239/138.78] w-[76.53%]"
+          bubbleClassName="absolute left-[clamp(0px,2.67vw,10px)] top-[calc(clamp(10px,29.87vw,112px)*-1)] aspect-[239/139] w-[clamp(30px,76.27vw,286px)]"
           text={SECOND_BUBBLE_TEXT}
-          textClassName="top-[28.8%]"
+          textClassName="top-[clamp(5px,11.2vw,42px)]"
         />
         <img src="/images/cartoon3.png" alt="사주 안내해주는 이미지" />
         <Overlay color="white" className="bottom-0 aspect-[375/118]" />

@@ -8,7 +8,7 @@ interface IMultiTextCellProps {
 
 const MultiTextCell = ({ item }: IMultiTextCellProps) => {
   return (
-    <div className="flex flex-col justify-center gap-[6px]">
+    <div className="flex flex-col justify-center gap-[clamp(1px,1.6vw,6px)]">
       {item.map((item) => (
         <TwoLineText key={item.id} ch={item.ch} ko={item.ko} />
       ))}

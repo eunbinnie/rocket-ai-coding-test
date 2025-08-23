@@ -34,8 +34,8 @@ table > * {
   content: '';
   position: absolute;
   width: 100%;
-  top: 8px;
-  bottom: 8px;
+  top: clamp(2px, 2.133vw, 8px);
+  bottom: clamp(2px, 2.133vw, 8px);
   border-top: 1px solid #2b557e;
   border-bottom: 1px solid #2b557e;
   pointer-events: none;
@@ -47,8 +47,8 @@ table > * {
   height: 100%;
   top: 0;
   bottom: 0;
-  left: 8px;
-  right: 8px;
+  left: clamp(2px, 2.133vw, 8px);
+  right: clamp(2px, 2.133vw, 8px);
   border-left: 1px solid #2b557e;
   border-right: 1px solid #2b557e;
   pointer-events: none;

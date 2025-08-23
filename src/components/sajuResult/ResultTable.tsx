@@ -16,7 +16,7 @@ import MultiTextCell from '../table/MultiTextCell';
 
 const ResultTable = () => {
   return (
-    <table className="mx-3 mt-[26px] w-[calc(100%-24px)] table-fixed border-r border-black">
+    <table className="mx-[clamp(2px,3.2vw,12px)] mt-[clamp(2px,6.933vw,26px)] w-[calc(100%-(clamp(2px,6.4vw,24px)))] table-fixed border-r border-black">
       <thead className="border-b border-black">
         <tr>
           <th className="border-r border-black">&nbsp;</th>
@@ -24,7 +24,7 @@ const ResultTable = () => {
             <th
               key={item + index}
               scope="col"
-              className="border-r-[0.5px] border-gray-500 py-3 text-xl leading-none last:border-none"
+              className="border-r-[0.5px] border-gray-500 py-[clamp(2px,3.2vw,12px)] text-[clamp(1px,5.3vw,20px)] leading-none last:border-none"
             >
               {item}
             </th>
@@ -85,7 +85,9 @@ const ResultTable = () => {
               {item.length > 0 ? (
                 <MultiTextCell item={item} />
               ) : (
-                <span className="text-[10px] font-bold">(없음)</span>
+                <span className="text-[clamp(1px,2.667vw,10px)] font-bold">
+                  (없음)
+                </span>
               )}
             </td>
           ))}

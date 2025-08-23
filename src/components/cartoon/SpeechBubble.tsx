@@ -20,7 +20,7 @@ const SpeechBubble = ({
       <Image src={imgSrc} alt="말풍선" fill priority sizes="max-width:100%" />
       <p
         className={cn(
-          'absolute left-1/2 grid -translate-x-1/2 whitespace-nowrap text-center text-[clamp(1px,4.25vw,18px)] leading-[1.5]',
+          'absolute left-1/2 grid -translate-x-1/2 whitespace-nowrap text-center text-[clamp(2px,4.8vw,18px)] leading-[1.5]',
           textClassName,
         )}
       >
