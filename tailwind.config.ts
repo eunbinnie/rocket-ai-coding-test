@@ -20,6 +20,7 @@ const config: Config = {
         gray: {
           100: '#F5F3EC',
           200: '#F9F9F9',
+          400: '#9B9B9B',
           500: '#8A8A8A',
           600: '#424242',
           800: '#2F2F2F',
@@ -47,6 +48,9 @@ const config: Config = {
           'linear-gradient(0deg, rgba(0, 0, 0, 0) 25.16%, #000000 100%)',
         'overlay-light-down':
           'linear-gradient(180deg, rgba(243, 242, 239, 0) 25.16%, #F3F2EF 100%)',
+      },
+      boxShadow: {
+        'table-shadow': '0px 4px 4px 0px rgba(0, 0, 0, 0.25)',
       },
     },
   },

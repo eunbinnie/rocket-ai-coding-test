@@ -12,10 +12,8 @@ const ResultTitle = ({ name, birth }: IResultTitleProps) => {
     <>
       {/* 사주 결과 타이틀 */}
       <div className="grid text-center text-gray-600">
-        <h1 className="text-[clamp(1px,4.25vw,16px)]">{name}님의 사주</h1>
-        <p className="mt-[2.9%] text-[clamp(1px,4.25vw,20px)] font-bold">
-          {birth}
-        </p>
+        <h1 className="">{name}님의 사주</h1>
+        <p className="mt-3 text-xl font-bold">{birth}</p>
       </div>
 
       {/* 아이콘 포지셔닝 */}

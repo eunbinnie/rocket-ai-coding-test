@@ -20,6 +20,16 @@ img {
   width: 100%;
 }
 
+table,
+th,
+td {
+  border-collapse: collapse;
+}
+
+table > * {
+  text-align: center;
+}
+
 .saju-result-wrapper::before {
   content: '';
   position: absolute;
